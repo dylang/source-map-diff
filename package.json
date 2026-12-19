@@ -41,7 +41,7 @@
         "load-json-file": "7.0.1",
         "text-treeview": "1.0.2",
         "webtreemap": "2.0.1",
-        "yargs-parser": "22.0.0"
+        "yargs-parser": "22.0.1"
     },
     "devDependencies": {
         "@biomejs/biome": "2.6.8",

@@ -27,8 +27,8 @@ importers:
         specifier: 2.0.1
         version: 2.0.1
       yargs-parser:
-        specifier: 22.0.0
-        version: 22.0.0
+        specifier: 22.0.1
+        version: 22.0.1
     devDependencies:
       '@biomejs/biome':
         specifier: 2.6.8
@@ -820,8 +820,8 @@ packages:
     engines: {node: '>=20.11'}
     hasBin: true
 
-  yargs-parser@22.0.0:
-    resolution: {integrity: sha512-rwu/ClNdSMpkSrUb+d6BRsSkLUq1fmfsY6TOpYzTwvwkg1/NRG85KBy3kq++A8LKQwX6lsu+aWad+2khvuXrqw==}
+  yargs-parser@22.0.1:
+    resolution: {integrity: sha512-gkUDz4TQOR0uDZku22nSnyeaCEpfoKlTKLGH1T5dpNU25rDX185GjC0y2xupfLAX0V+cxwjAoqREmh9XWqv5vQ==}
     engines: {node: ^20.19.0 || ^22.12.0 || >=23}
 
 snapshots:
@@ -1372,4 +1372,4 @@ snapshots:
 
   why-is-node-running@3.2.1: {}
 
-  yargs-parser@22.0.0: {}
+  yargs-parser@22.0.1: {}
